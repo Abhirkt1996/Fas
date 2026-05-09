@@ -1,0 +1,14 @@
+/* App specific styles */
+.content-container {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 64px);
+}
+
+/* Remove legacy overrides to allow Tailwind theme classes to work correctly */
+/* 
+.results-area { ... }
+.dark .results-area { ... }
+.sidebar-info { ... }
+.dark .sidebar-info { ... }
+*/
